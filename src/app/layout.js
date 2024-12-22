@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Bailley Waters - Pure Natural Water",
-  description: "Premium natural water brand delivering pure refreshment",
+  title: "Ecommerse Templete by Appniche",
+  description: "Created By Appniche Technologies",
 };
 
 export default function RootLayout({ children }) {
